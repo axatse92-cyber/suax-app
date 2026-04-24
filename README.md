@@ -75,6 +75,23 @@ flask-auth-app
 
 3. Use the signup page to create a new account or log in with an existing account.
 
+## Render Deployment
+
+This project supports both local SQLite and Render PostgreSQL.
+
+Set these environment variables on Render:
+
+- `SECRET_KEY` = a long random secret
+- `DATABASE_URL` = your Render PostgreSQL internal database URL
+
+The app automatically converts `postgres://` URLs to `postgresql://` for SQLAlchemy compatibility.
+
+Use this start command on Render:
+
+```
+gunicorn app:app
+```
+
 ## Contributing
 
 Feel free to submit issues or pull requests for improvements or bug fixes.
