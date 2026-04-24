@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Painter Services | SUAX Construction Company Ltd{% endblock %}
+
+{% block main_class %}main-site{% endblock %}
+
+{% block content %}
+    <main class="service-page service-painter">
+        <section class="service-hero">
+            <a class="service-home-link" href="{{ url_for('index') }}">Back to Home</a>
+            <div class="service-hero-copy">
+                <p class="service-eyebrow">Interior and exterior painting</p>
+                <h1>Fresh, clean painting services that lift the whole space.</h1>
+                <p class="service-intro">Choose painters for homes, offices, shops, and renovation sites with careful
+                    prep, smooth finishing, and strong attention to color detail.</p>
+            </div>
+            <div class="service-hero-panel">
+                <p>Available this week</p>
+                <strong>4 painters</strong>
+                <span>Perfect for touch-ups, full repaints, and polished finishing work.</span>
+            </div>
+        </section>
+
+        <section class="service-highlights">
+            <div class="service-highlight-card">
+                <span>Prep First</span>
+                <p>Surface cleaning, filling, and clean masking</p>
+            </div>
+            <div class="service-highlight-card">
+                <span>12 years</span>
+                <p>Experienced team members for every room size</p>
+            </div>
+            <div class="service-highlight-card">
+                <span>Color Care</span>
+                <p>Sharp finishes for modern interiors and exteriors</p>
+            </div>
+        </section>
+
+        <section class="service-grid">
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/painter.webp') }}" alt="John Doe, painter">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>John Doe</h2>
+                        <span>10 years</span>
+                    </div>
+                    <p class="service-card-location">Accra</p>
+                    <p>Handles full room transformations, protective coatings, and neat final detailing.</p>
+                    <p class="service-card-skills">Interior painting, touch-ups, finishing</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/painter 3.webp') }}" alt="Jane Smith, painter">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Jane Smith</h2>
+                        <span>8 years</span>
+                    </div>
+                    <p class="service-card-location">Kumasi</p>
+                    <p>Brings clean edging, smooth coats, and reliable prep work to every project.</p>
+                    <p class="service-card-skills">Exterior painting, edge work, prep</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/PAINTER5.webp') }}" alt="Bob Johnson, painter">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Bob Johnson</h2>
+                        <span>12 years</span>
+                    </div>
+                    <p class="service-card-location">Tema</p>
+                    <p>Experienced in large surfaces, office repaints, and long-lasting protective finishes.</p>
+                    <p class="service-card-skills">Commercial painting, coatings, large walls</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/PAINTER_4.webp') }}" alt="Alice Williams, painter">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Alice Williams</h2>
+                        <span>6 years</span>
+                    </div>
+                    <p class="service-card-location">Accra</p>
+                    <p>Ideal for home refreshes, color updates, and beautifully finished living spaces.</p>
+                    <p class="service-card-skills">Home repainting, accent walls, clean finish</p>
+                </div>
+            </article>
+        </section>
+    </main>
+{% endblock %}

@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block title %}Mason Services | SUAX Construction Company Ltd{% endblock %}
+
+{% block main_class %}main-site{% endblock %}
+
+{% block content %}
+    <main class="service-page service-mason">
+        <section class="service-hero">
+            <a class="service-home-link" href="{{ url_for('index') }}">Back to Home</a>
+            <div class="service-hero-copy">
+                <p class="service-eyebrow">Strong building finishes</p>
+                <h1>Skilled masons for block work, plastering, tiling, and renovation.</h1>
+                <p class="service-intro">Find reliable masons for structural work and finishing details, whether you
+                    are starting a new project or improving an existing property.</p>
+            </div>
+            <div class="service-hero-panel">
+                <p>Available this week</p>
+                <strong>6 masons</strong>
+                <span>Built for site work, upgrades, extensions, and finishing touches.</span>
+            </div>
+        </section>
+
+        <section class="service-highlights">
+            <div class="service-highlight-card">
+                <span>Site Ready</span>
+                <p>Fast deployment for ongoing projects</p>
+            </div>
+            <div class="service-highlight-card">
+                <span>10+</span>
+                <p>Years of hands-on masonry experience</p>
+            </div>
+            <div class="service-highlight-card">
+                <span>Detail</span>
+                <p>Clean finishes for walls, floors, and surfaces</p>
+            </div>
+        </section>
+
+        <section class="service-grid">
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/CONSTRUCTION2.webp') }}" alt="Kwame Mensah, mason">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Kwame Mensah</h2>
+                        <span>6 years</span>
+                    </div>
+                    <p class="service-card-location">Accra</p>
+                    <p>Works on strong walling, surface leveling, and dependable finishing for homes.</p>
+                    <p class="service-card-skills">Block laying, plastering, tiling</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/CONSTRUCTION2.webp') }}" alt="Yaw Boateng, mason">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Yaw Boateng</h2>
+                        <span>8 years</span>
+                    </div>
+                    <p class="service-card-location">Kumasi</p>
+                    <p>Trusted for renovation support, clean plaster work, and accurate site measurements.</p>
+                    <p class="service-card-skills">Plaster finishing, renovation, site prep</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/RENOVATION.webp') }}" alt="Kofi Asare, mason">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Kofi Asare</h2>
+                        <span>10 years</span>
+                    </div>
+                    <p class="service-card-location">Tema</p>
+                    <p>Experienced in large projects, tiling layouts, and neat block structure execution.</p>
+                    <p class="service-card-skills">Tiling, structure work, floor finishing</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/CONSTRUCTION2.webp') }}" alt="Abdul Rahman, mason">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Abdul Rahman</h2>
+                        <span>5 years</span>
+                    </div>
+                    <p class="service-card-location">Accra</p>
+                    <p>Supports residential projects with quick turnaround and clean site delivery.</p>
+                    <p class="service-card-skills">Walling, patch work, finishing</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/RENOVATION3.webp') }}" alt="Kojo Owusu, mason">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Kojo Owusu</h2>
+                        <span>7 years</span>
+                    </div>
+                    <p class="service-card-location">Takoradi</p>
+                    <p>Balances speed and neat detail for extensions, courtyards, and repair jobs.</p>
+                    <p class="service-card-skills">Extensions, repairs, finishing detail</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="{{ url_for('static', filename='images/CONSTRUCTION2.webp') }}" alt="Daniel Tetteh, mason">
+                <div class="service-card-body">
+                    <div class="service-card-top">
+                        <h2>Daniel Tetteh</h2>
+                        <span>9 years</span>
+                    </div>
+                    <p class="service-card-location">Tema</p>
+                    <p>Ideal for tile work, smooth surfaces, and strong support on active construction sites.</p>
+                    <p class="service-card-skills">Tile setting, plastering, structural support</p>
+                </div>
+            </article>
+        </section>
+    </main>
+{% endblock %}

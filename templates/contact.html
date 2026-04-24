@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Us{% endblock %}
+
+{% block extra_head %}
+<style>
+    .dropdown {
+        position: relative;
+        display: inline-flex;
+    }
+
+    .dropdown-btn {
+        background-color: blue;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: white;
+        min-width: 160px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+    }
+
+    .dropdown-content a {
+        color: rgb(253, 251, 251);
+        padding: 10px;
+        text-decoration: none;
+        display: block;
+    }
+
+    .dropdown-content a:hover {
+        background-color: #948ee8;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+</style>
+{% endblock %}
+
+{% block main_class %}main-site{% endblock %}
+
+{% block content %}
+    <nav class="page-nav">
+        <a href="{{ url_for('index') }}">Home</a>
+        <a href="{{ url_for('contact') }}">Contact</a>
+        <a href="{{ url_for('gallery') }}">Gallery</a>
+
+        <div class="dropdown">
+            <div class="dropdown-btn">Our Services</div>
+
+            <div class="dropdown-content">
+                <a href="{{ url_for('electrician') }}">Electrician</a>
+                <a href="{{ url_for('maison') }}">Mason</a>
+                <a href="{{ url_for('plumber') }}">Plumber</a>
+                <a href="{{ url_for('painter') }}">Painter</a>
+                <a href="#">Carpenter</a>
+            </div>
+        </div>
+    </nav>
+
+    <h1>SUAX CONSTRUCTION COMPANY LTD</h1>
+
+    <div class="contact">
+        <h1>Contact Us</h1>
+        <form action="https://formspree.io/f/xjgpqjdl" method="POST">
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label>NAME: </label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+            <input type="submit" value="Submit" onclick="alert('Your message has been sent!')">
+        </form><br>
+        <em style="color: white;">Or reach out to us on WhatsApp:</em><br>
+        <a href="http://wa.me/+233555775210?text=Hello, I would like to inquire about your services."
+            target="_blank"><img src="{{ url_for('static', filename='images/WhatsApp-logo-Transparent-Background.png') }}" width="100px"
+                alt="WhatsApp Icon"></a>
+    </div>
+{% endblock %}
